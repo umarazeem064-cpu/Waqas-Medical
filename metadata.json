@@ -1,0 +1,6 @@
+{
+  "name": "Waqas Medical and Dental Clinic",
+  "description": "Comprehensive painless dental care, cosmetic dentistry, scaling, orthodontics, root canal treatments, and family healthcare in Green Town, Lahore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
